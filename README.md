@@ -58,3 +58,18 @@ A personal expense tracking application built using Node.js, Express.js, MongoDB
 
 Vikas Gupta
 
+
+## Screenshots
+
+### 1. Expense Dashboard
+![Expense Dashboard](screenshots/dashboard.png)
+
+### 2. Add Expense
+![Add Expense](screenshots/add-expense.png)
+
+### 3. Expense Details
+![Expense Details](screenshots/expense-details.png)
+
+### 4. Update Expense
+![Update Expense](screenshots/update-expense.png)
+
