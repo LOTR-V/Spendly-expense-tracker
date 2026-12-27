@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Page</title>
+    <link rel="stylesheet" href="/show.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Expense Details</h1>
+
+        <!-- Navigation -->
+        <div class="navigation-links">
+            <a href="/expenses">All Expenses</a>
+            <a href="/expenses/new">Add Expense</a>
+            <a href="/logout">Logout</a>
+        </div>
+
+        <!-- Card -->
+        <div class="card">
+            <p><strong>Expense Name:</strong> <%= expense.expenseName %></p>
+            <p><strong>Amount:</strong> &#36 <%= expense.amount %></p>
+            <p><strong>Description:</strong> <%= expense.description %></p>
+            <p><strong>Date:</strong> <%= expense.date.toDateString() %></p>
+
+            <!-- Actions -->
+            <div class="action-buttons">
+                <a class="edit-btn" href="/expenses/<%= expense._id %>/edit">Update</a>
+
+                <form method="POST" action="/expenses/<%=expense._id %>?_method=DELETE">
+                    <button class="delete-btn">Delete</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

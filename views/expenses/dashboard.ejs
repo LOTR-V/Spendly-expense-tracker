@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/dashboard.css">
+    <title>Dashboard</title>
+</head>
+<body>
+
+
+    <div class="container">
+        <h1> Welcome to Expense Tracker</h1>
+        <div class="navigation-links">
+            <a class="link1" href="/expenses/new">Add expenses</a>
+            <a class="link2" href="/expenses">Expense list</a>
+
+            <!-- <h1>Welcome <%= user %></h1> -->
+            <a href="/logout">Logout</a>
+        </div>
+        
+        <p>Track and manage your expense effectively. Use the navigation links to add new expenses or view expense history</p>
+    </div>
+    <div class="listing">
+         <h3>Expense list</h3>
+           <% for(let expense of allExpense) {%>
+            <div class="single-expense">
+            <a class="expense-link" href="/expenses/<%= expense._id  %>">
+             <p><%= expense.expenseName %></p>
+              <p> Amount:&#36 <%= expense.amount %></p> 
+              <p>Date: <%= expense.date %></p> 
+              </a>
+            </div>
+           
+                  <% } %> 
+                  
+                  </div> 
+        
+</body>
+</html>

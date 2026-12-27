@@ -1,0 +1,127 @@
+/* body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.expense-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Card style for each expense */
+.expense-card {
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+    text-align: left;
+    border: 1px solid black;
+}
+
+/* Hover effect */
+.expense-card:hover {
+    background-color: #f9fafb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+} */
+
+ 
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f5f6fa;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 20px;
+  background-color: white;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.container h1 {
+  margin-bottom: 15px;
+}
+
+/* Navigation Links */
+.navigation-links {
+  margin: 15px 0;
+}
+
+.navigation-links a {
+  text-decoration: none;
+  padding: 8px 15px;
+  margin: 5px;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+}
+
+/* Buttons */
+.link1 {
+  background-color: #28a745;
+}
+
+.link2 {
+  background-color: #007bff;
+}
+
+.navigation-links a:last-child {
+  background-color: #dc3545;
+}
+
+/* Paragraph */
+.container p {
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Expense Listing */
+.listing {
+  width: 80%;
+  margin: 20px auto;
+}
+
+/* Each Expense Card */
+.single-expense {
+  background-color: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Link inside card */
+.expense-link {
+  text-decoration: none;
+  color: black;
+  display: block;
+}
+
+/* Text */
+.single-expense p {
+  margin: 5px 0;
+}

@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Expense</title>
+    <link rel="stylesheet" href="/edit.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Update Expense</h1>
+
+        <!-- Navigation -->
+        <div class="navigation-links">
+            <a href="/expenses">All Expenses</a>
+            <a href="/expenses/new">Add Expense</a>
+            <a href="/logout">Logout</a>
+        </div>
+
+        <!-- Form Card -->
+        <div class="card">
+            <form method="POST" action="/expenses/<%= expense._id %>?_method=PUT">
+
+                <div class="form-group">
+                    <label>Expense Name:</label>
+                    <input type="text" name="expenseName" value="<%= expense.expenseName %>" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Amount:</label>
+                    <input type="number" name="amount" value="<%= expense.amount %>" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Date:</label>
+                    <input type="date" name="date" value="<%= expense.date.toISOString().split('T')[0] %>">
+                </div>
+
+                <div class="form-group">
+                    <label>Description:</label>
+                    <textarea name="description"><%= expense.description %></textarea>
+                </div>
+
+                <button class="btn">Update Expense</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
